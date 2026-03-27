@@ -1,0 +1,130 @@
+.education-list {
+  position: relative;
+  padding: 40px 0;
+}
+
+.education-list::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(180deg, var(--primary) 0%, var(--secondary) 100%);
+  transform: translateX(-50%);
+}
+
+.education-item {
+  margin-bottom: 50px;
+  animation: fadeInUp 0.8s ease-out;
+}
+
+.education-item:nth-child(even) {
+  margin-right: auto;
+  margin-left: 50%;
+  padding-left: 40px;
+  text-align: left;
+}
+
+.education-item:nth-child(odd) {
+  margin-left: auto;
+  margin-right: 50%;
+  padding-right: 40px;
+  text-align: right;
+}
+
+.education-timeline {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.timeline-dot {
+  width: 20px;
+  height: 20px;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  border: 3px solid var(--background);
+  border-radius: 50%;
+  position: relative;
+  z-index: 2;
+  box-shadow: 0 0 20px rgba(0, 216, 255, 0.5);
+}
+
+.timeline-line {
+  position: absolute;
+  top: 20px;
+  width: 2px;
+  height: 100%;
+  background: var(--border);
+}
+
+.education-content {
+  background: linear-gradient(180deg, var(--surface) 0%, var(--surface-light) 100%);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 25px;
+  transition: var(--transition);
+}
+
+.education-content:hover {
+  border-color: var(--primary);
+  box-shadow: 0 15px 40px rgba(0, 216, 255, 0.15);
+  transform: translateY(-5px);
+}
+
+.education-degree {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+  color: var(--primary);
+}
+
+.education-school {
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: var(--text);
+}
+
+.education-period {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.education-details {
+  color: var(--text-secondary);
+  line-height: 1.7;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+  .education-list::before {
+    left: 0;
+    width: 2px;
+  }
+
+  .education-item:nth-child(even),
+  .education-item:nth-child(odd) {
+    margin-left: 40px;
+    margin-right: 0;
+    padding-left: 40px;
+    padding-right: 0;
+    text-align: left;
+  }
+
+  .education-timeline {
+    left: 0;
+    transform: translateX(-11px);
+  }
+
+  .education-content {
+    padding: 20px;
+  }
+
+  .education-degree {
+    font-size: 1.1rem;
+  }
+}
