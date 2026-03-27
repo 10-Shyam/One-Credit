@@ -250,7 +250,7 @@ Modify education details in the Education component:
 ```javascript
 e('h3', { style: { color: '#00d8ff' } }, 'Your Degree'),
 e('p', { style: { ... } }, 'Your Institution'),
-e('p', { style: { ... } }, '2022 - Present'),
+e('p', { style: { ... } }, '2023 - Present'),
 e('p', { style: { ... } }, 'Your description')
 ```
 

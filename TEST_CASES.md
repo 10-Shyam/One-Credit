@@ -148,7 +148,7 @@
 - ✅ Education item shows:
   - Degree: BE in Artificial Intelligence & Machine Learning
   - Institution: Engineering Institute
-  - Period: 2022 - Present
+  - Period: 2023 - Present
   - Description visible
 - ✅ Timeline styling applied
 - ✅ Hover effects work

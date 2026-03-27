@@ -5,7 +5,7 @@ export default function Education() {
     {
       degree: 'BE in Artificial Intelligence & Machine Learning',
       school: 'Engineering Institute',
-      period: '2022 - Present',
+      period: '2023 - Present',
       details: 'Pursuing specialized degree with focus on AI/ML algorithms, data science, and backend systems.'
     },
     {
